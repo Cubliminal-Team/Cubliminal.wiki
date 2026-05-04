@@ -1,1 +1,1 @@
-## Here's a quick overview of everything added so far:
+## Content added so far:
