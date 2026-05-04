@@ -13,12 +13,14 @@
 * Level 0 blocks (wallpapers, carpets, ceiling, fluorescent lights...)
 * Level 1 blocks (asphalt, slippery puddles, beams...)
 * The flux capacitor, a machine capable of breaking reality
+* The 
 * Cans (with almond water, empty...)
 * Tables, usable chairs
 * Fillable pipes and ducts
 * Fluids: contaminated water, black sludge
 * Documents and writable variants
 * Signs, more interior decoration
+* Wooden crates
 * Computers and circuitry (not usable yet)
 * Weapons: nailed bat and wooden plank
 ### Biomes
