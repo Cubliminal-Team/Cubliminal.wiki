@@ -6,6 +6,7 @@
 * Noclip, realistic
 * Sanity that decreases in the backrooms and you can recover through almond water
 * Paranoia, an illness that distorts colors and makes your vision difficult
+* Reverb WITHOUT SOUND PHYSICS MOD
 * The Manila Room, your escape route from level 0
 * General blackouts that leave level 1 unlit periodically
 * Writable documents with custom images
