@@ -13,6 +13,7 @@
 * Level 0 blocks (wallpapers, carpets, ceiling, fluorescent lights...)
 * Level 1 blocks (asphalt, slippery puddles, beams, several light variants...)
 * The flux capacitor, a machine capable of breaking reality
+* The manila portal, almost a see through frame
 * The _the_
 * Cans (with almond water, empty...)
 * Tables, usable chairs
