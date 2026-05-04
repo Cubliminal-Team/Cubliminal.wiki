@@ -14,7 +14,7 @@
 * Level 1 blocks (asphalt, slippery puddles, beams, several light variants...)
 * The flux capacitor, a machine capable of breaking reality
 * The manila portal, almost a see through doorframe
-* The _the_
+* The _the_ (self explanatory)
 * Cans (with almond water, empty...)
 * Tables, usable chairs
 * Fillable pipes and ducts
