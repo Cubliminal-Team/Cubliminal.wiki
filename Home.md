@@ -23,7 +23,11 @@
 * Signs, more interior decoration
 * Wooden crates
 * Computers and circuitry (not usable yet)
+### Items
+* Wallpapers
 * Weapons: nailed bat and wooden plank
+* Silver ingot
+* Basically all blocks have items, so here we include almond water, empty cans, documents...
 ### Biomes
 * Level 0: "the lobby", "pillar zone", "redrooms"
 * Level 1: 4 different sectors with deep variants ("aquila", "gild", "gothic", "ouroboros")
