@@ -1,5 +1,27 @@
 ## Current content:
 ### Levels
-* Level 0
-* Level 1 (work in progress)
-### 
+* Level 0 - infinite
+* Level 1 (work in progress) - infinite
+### Mechanics
+* Noclip, realistic
+* Sanity that decreases in the backrooms and you can recover through almond water
+* The Manila Room, your escape route from level 0
+* General blackouts that leave level 1 unlit periodically
+* Writable documents with custom images
+### Blocks
+* Level 0 blocks (wallpapers, carpets, ceiling, fluorescent lights...)
+* Level 1 blocks (asphalt, slippery puddles, beams...)
+* The flux capacitor, a machine capable of breaking reality
+* Cans (with almond water, empty...)
+* Tables, usable chairs
+* Fillable pipes and ducts
+* Fluids: contaminated water, black sludge
+* Documents and writable variants
+* Signs, more interior decoration
+* Computers and circuitry (not usable yet)
+* Weapons: nailed bat and wooden plank
+### Biomes
+* Level 0: "the lobby", "pillar zone", "redrooms"
+* Level 1: 4 different sectors with deep variants ("aquila", "gild", "gothic", "ouroboros")
+### Entities
+* Ehhh these are still being worked on for level 1
